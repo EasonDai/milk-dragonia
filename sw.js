@@ -2,7 +2,7 @@
 // public files within this game's scope, and only evict our own revisions.
 const root = self.registration.scope
 const prefix = 'milk-dragonia|' + root + '|'
-const revision = prefix + '9aa7c8a6e58744a3'
+const revision = prefix + '9ee8bdfa71a9a881'
 const files = ['index.html','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','icon-180.png']
 const assets = files.map(file => new URL(file, root).href)
 self.addEventListener('install', event => {
