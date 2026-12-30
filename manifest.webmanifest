@@ -1,18 +1,31 @@
 {
-  "id":"./",
-  "lang":"zh-CN",
-  "name":"奶龙国 · 金呱岛",
-  "short_name":"奶龙国",
-  "description":"在金呱岛和 27 位岛民一起捧腹大笑、跨海送货、集章加冕。",
-  "start_url":"./",
-  "scope":"./",
-  "display":"standalone",
-  "orientation":"any",
-  "theme_color":"#252f2c",
-  "background_color":"#f6e8c1",
-  "icons":[
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  "id": "./",
+  "lang": "zh-CN",
+  "name": "奶龙国 · 金呱岛",
+  "short_name": "奶龙国",
+  "description": "在金呱岛和 27 位岛民一起捧腹大笑、跨海送货、集章加冕。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#252f2c",
+  "background_color": "#f6e8c1",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
